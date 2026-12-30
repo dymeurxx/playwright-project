@@ -15,7 +15,7 @@ import { employeeData } from '../utils/randomNames';
     await expect(page.locator('.oxd-input-field-error-message').nth(0)).toBeVisible();
 
     await expect(page.locator('.oxd-input-field-error-message').nth(1)).toBeVisible();
-    await page.waitForTimeout(5000);
+    await page.waitForTimeout(3000);
 
 
 
